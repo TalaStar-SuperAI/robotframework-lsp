@@ -56,7 +56,7 @@ robocorp-actions = "^0.2.0" # Just needed for testing.
 sema4ai-actions = "^0.3.1" # Just needed for testing.
 
 numpy = "<2"
-black = "^24.3.0"
+black = ">=24.3,<27.0"
 ruff = "^0.1.14"
 mypy = "^1.1.1"
 isort = { version = "^5.12.0", python = "^3.8" }
